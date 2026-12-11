@@ -28,4 +28,4 @@ I built it to showcase my web development skills and projects.
 3. Open index.html in your browser.
 
 ## Author
-Your Name
+Rinku Seervi
